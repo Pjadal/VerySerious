@@ -104,8 +104,3 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
-
-
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ibrary/
